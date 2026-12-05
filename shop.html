@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop — Selina Collection</title>
+    <meta name="description" content="Browse everything Selina imports from China.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav">
+
+            <a href="index.html" class="logo">
+                <img class="logo-img" src="images/logo.png" alt="" onerror="this.style.display='none'">
+                <span>Selina <b>Collection</b></span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle menu"></button>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html" aria-current="page">Shop</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+            <button class="cart-btn" data-cart-open aria-label="Open request">
+                My request <span class="badge" data-cart-count>0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head">
+            <div class="container">
+                <h1>The collection</h1>
+                <p class="lead">Everything Selina imports, in one place. Tap a picture to see more photos.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="toolbar">
+                    <div class="chips" id="filters"></div>
+                    <div class="toolbar-right">
+                        <input type="search" id="search" placeholder="Search items…" aria-label="Search items">
+                        <select id="sort" aria-label="Sort items">
+                            <option value="featured">Featured</option>
+                            <option value="price-asc">Price: GHS5 to GHS10,0000</option>
+                            <option value="price-desc">Price: GHS10,0000 to GHS5</option>
+                            <option value="name">Name </option>
+                        </select>
+                    </div>
+                </div>
+                <p class="result-count" id="result-count"></p>
+                <div class="grid" id="product-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Selina Collection. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/product.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
